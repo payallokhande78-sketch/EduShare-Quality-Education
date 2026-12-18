@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduShare | Quality Education</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">📚 EduShare</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#materials">Materials</a>
+    <a href="#tips">Tips</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">SDG 4 • QUALITY EDUCATION PROJECT</span>
+    <h1>Learn Free in the <span>Digital World</span></h1>
+    <p>Share notes, download study materials,
+    and build better learning habits together.</p>
+    <a href="#materials" class="btn">Explore Study Materials</a>
+  </div>
+  <div class="shield">📚</div>
+</section>
+
+<section class="section" id="materials">
+  <h2>Study Materials</h2>
+  <p class="subtitle">Search and download free notes.</p>
+
+  <input type="text" id="search" placeholder="Search notes... e.g. DBMS" onkeyup="searchNotes()" class="search-box">
+
+  <div class="cards" id="list">
+    <!-- Notes will come from script.js -->
+  </div>
+
+  <div class="upload-box">
+    <h3>⬆️ Upload Your Notes</h3>
+    <input type="text" id="title" placeholder="Title - e.g. DBMS Notes Unit 1">
+    <input type="text" id="subject" placeholder="Subject - e.g. DBMS">
+    <input type="text" id="name" placeholder="Your Name">
+    <button class="btn" onclick="upload()">Upload Material</button>
+    <p id="msg1"></p>
+  </div>
+</section>
+
+<section class="section safety" id="tips">
+  <h2>Study Smart</h2>
+  <p class="subtitle">Simple habits make a big difference.</p>
+
+  <div class="tips">
+    <div class="tip">📝 Make short notes daily.</div>
+    <div class="tip">📚 Revise every subject weekly.</div>
+    <div class="tip">⏰ Study 2 hours without phone.</div>
+    <div class="tip">👥 Share notes with friends.</div>
+    <div class="tip">🎯 Set small daily goals.</div>
+    <div class="tip">💻 Use free online resources.</div>
+    <div class="tip">🚫 Never copy without understanding.</div>
+    <div class="tip">😴 Take proper sleep before exam.</div>
+  </div>
+</section>
+
+<section class="section" id="quiz">
+  <h2>Education Quiz</h2>
+  <p class="subtitle">Test your knowledge!</p>
+
+  <div class="quiz-box">
+    <div id="question">Click Start Quiz to begin.</div>
+    <div id="options"></div>
+    <p id="quiz-result"></p>
+    <button id="start-btn" class="btn">Start Quiz</button>
+    <button id="next-btn" class="btn" hidden>Next Question</button>
+  </div>
+</section>
+
+<section class="section checklist">
+  <h2>Student Checklist</h2>
+  <p class="subtitle">Follow these practices every day.</p>
+
+  <div class="tips">
+    <label><input type="checkbox"> I revised my notes today.</label>
+    <label><input type="checkbox"> I completed my assignment.</label>
+    <label><input type="checkbox"> I shared one note with a friend.</label>
+    <label><input type="checkbox"> I studied without distraction.</label>
+    <label><input type="checkbox"> I solved one quiz question.</label>
+  </div>
+</section>
+
+<section class="section" id="login">
+  <h2>Join EduShare</h2>
+  <p class="subtitle">Register for free.</p>
+
+  <div class="quiz-box">
+    <input type="text" id="uname" placeholder="Enter Your Name" class="search-box">
+    <input type="email" id="email" placeholder="Enter Email" class="search-box">
+    <button class="btn" onclick="login()">Register Free</button>
+    <p id="msg2"></p>
+  </div>
+</section>
+
+<footer>
+  <h3>📚 EduShare</h3>
+  <p>SDG 4 - Quality Education & Free Learning</p>
+  <p>By Payal Rahul Lokhande | MIT ACSC Alandi, Pune | TY BSc CS</p>
+  <p>Learn Free. Share Free. Grow Together.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
